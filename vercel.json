@@ -1,5 +1,4 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "app": {
       "root": ".",
@@ -8,15 +7,11 @@
     }
   },
   "rewrites": [
-    { "source": "/(.*)", "destination": { "service": "app" } }
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
+    }
   ]
 }
-```[cite: 1]
-
----
-
-### Setelah Keempat File Disimpan
-Jalankan kembali di Terminal:
-```bash
-git add .
-git status
